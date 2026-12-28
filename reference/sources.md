@@ -39,6 +39,7 @@ Every claim in the handbook points to a row here by its short name, for example 
 | hig-entering-data | [Entering data](https://developer.apple.com/design/human-interface-guidelines/entering-data) | guideline | 2026-12-28 |
 | hig-keyboards | [Virtual keyboards](https://developer.apple.com/design/human-interface-guidelines/virtual-keyboards) | guideline | 2026-12-28 |
 | hig-physical-keyboards | [Keyboards](https://developer.apple.com/design/human-interface-guidelines/keyboards) | guideline | 2026-12-28 |
+| hig-search-fields | [Search fields](https://developer.apple.com/design/human-interface-guidelines/search-fields) | guideline | 2026-12-28 |
 | hig-searching | [Searching](https://developer.apple.com/design/human-interface-guidelines/searching) | guideline | 2026-12-28 |
 | hig-scroll-views | [Scroll views](https://developer.apple.com/design/human-interface-guidelines/scroll-views) | guideline | 2026-12-28 |
 | hig-sheets | [Sheets](https://developer.apple.com/design/human-interface-guidelines/sheets) | guideline | 2026-12-28 |
@@ -99,6 +100,8 @@ Every claim in the handbook points to a row here by its short name, for example 
 | apple-testflight | [TestFlight](https://developer.apple.com/testflight/) | docs | 2026-12-28 |
 | apple-duo-prepare | [Preparing your app for iPhone Duo](https://developer.apple.com/documentation/technologyoverviews/preparing-your-app-for-iphone-duo) | docs | 2026-12-28 |
 | apple-liquid-glass | [Adopting Liquid Glass](https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass) | guideline | 2026-12-28 |
+| apple-brand-talk | [WWDC 2026: Communicate your brand identity on iOS](https://developer.apple.com/videos/play/wwdc2026/251/) | guideline | 2026-12-28 |
+| ios-264-search | [9to5Mac: iOS 26.4 beta puts search back into the bar of two apps](https://9to5mac.com/2026/02/23/ios-26-4-makes-two-app-updates-that-bring-back-ios-18-designs/) | industry | 2026-12-28 |
 | apple-passkeys | [Supporting passkeys](https://developer.apple.com/documentation/authenticationservices/supporting-passkeys) | docs | 2026-12-28 |
 | apple-local-network | [TN3179: local network privacy](https://developer.apple.com/documentation/technotes/tn3179-understanding-local-network-privacy) | docs | 2026-12-28 |
 | apple-universal-links | [Supporting universal links](https://developer.apple.com/documentation/xcode/supporting-universal-links-in-your-app) | docs | 2026-12-28 |
@@ -129,6 +132,8 @@ Every claim in the handbook points to a row here by its short name, for example 
 | android-17 | [Behavior changes for apps targeting Android 17](https://developer.android.com/about/versions/17/behavior-changes-17) | rule | 2026-12-28 |
 | android-17-all | [Behavior changes for all apps on Android 17](https://developer.android.com/about/versions/17/behavior-changes-all) | rule | 2026-12-28 |
 | android-nav-principles | [Principles of navigation](https://developer.android.com/guide/navigation/principles) | guideline | 2026-12-28 |
+| android-floating-toolbar | [Floating toolbar](https://developer.android.com/develop/ui/compose/components/floating-toolbar) | docs | 2026-12-28 |
+| google-photos-bar | [9to5Google: floating bottom bar in Google Photos on Android](https://9to5google.com/2026/07/17/google-photos-floating-bottom-bar-android/) | industry | 2026-12-28 |
 | android-nav-design | [Layout and navigation patterns](https://developer.android.com/design/ui/mobile/guides/layout-and-content/layout-and-nav-patterns) | guideline | 2026-12-28 |
 | android-back-design | [Predictive back design](https://developer.android.com/design/ui/mobile/guides/patterns/predictive-back) | guideline | 2026-12-28 |
 | android-layout | [Layout basics](https://developer.android.com/design/ui/mobile/guides/layout-and-content/layout-basics) | guideline | 2026-12-28 |
@@ -244,6 +249,7 @@ Every claim in the handbook points to a row here by its short name, for example 
 | nng-dark-mode | [Dark mode vs. light mode: which is better?](https://www.nngroup.com/articles/dark-mode/) | study | 2026-12-28 |
 | nng-dark-mode-users | [Dark mode: how users think about it (115 people)](https://www.nngroup.com/articles/dark-mode-users-issues/) | study | 2026-12-28 |
 | nng-reading | [Reading content on mobile devices (276 people)](https://www.nngroup.com/articles/mobile-content/) | study | 2026-12-28 |
+| mobbin-tab-bar | [Mobbin: tab bars in released apps](https://mobbin.com/glossary/tab-bar) | industry | 2026-12-28 |
 | nng-liquid-glass | [Liquid Glass criticism](https://www.nngroup.com/articles/liquid-glass/) | expert | 2026-12-28 |
 | nng-push | [Push notifications](https://www.nngroup.com/articles/push-notification/) | expert | 2026-12-28 |
 | nng-permissions | [Permission requests](https://www.nngroup.com/articles/permission-requests/) | expert | 2026-12-28 |

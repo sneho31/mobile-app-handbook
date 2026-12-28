@@ -14,7 +14,7 @@ Open only what the task needs: usually this page and one or two others. Each cha
 | Start a new app, decide what to build | [guide/02-plan.md](guide/02-plan.md), [checklists/new-app.md](checklists/new-app.md), [templates/app-brief.md](templates/app-brief.md) |
 | Choose a framework or a library, arrange the code | [reference/frameworks.md](reference/frameworks.md) |
 | Plan a screen | [templates/screen-spec.md](templates/screen-spec.md), [an example](templates/screen-spec-example.md), [guide/11-behavior.md](guide/11-behavior.md) |
-| Tabs, back, sheets, search, deep links | [guide/03-navigation.md](guide/03-navigation.md) |
+| Tabs, a bar with character, floating bars, back, sheets, search, deep links | [guide/03-navigation.md](guide/03-navigation.md) |
 | Layout, tablets, foldables, safe areas, target sizes, keyboard and mouse | [guide/04-layout-and-touch.md](guide/04-layout-and-touch.md) |
 | Text sizes, colors, dark mode, icons | [guide/05-visual-design.md](guide/05-visual-design.md), [templates/design-tokens.json](templates/design-tokens.json) |
 | Buttons, lists, menus, dialogs, charts | [guide/06-components.md](guide/06-components.md) |

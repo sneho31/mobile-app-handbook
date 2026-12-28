@@ -6,6 +6,7 @@
 - Navigation takes you places. It never performs actions.
 - Back must always work, and must do what the phone's owner expects.
 - Every tab remembers where you were.
+- The bar may have character. Change its look, not how it works.
 
 ## Choosing a structure
 
@@ -29,6 +30,34 @@
 - **Consider.** Tapping the current item again returns to its first screen and scrolls to the top. Many apps do this, so people try it.
 
 On wide windows the bar moves. On Android, large screens get a rail at the side instead, and medium ones can use either [android-nav-design]. On iPhone Duo the system puts bars at the side by itself, on the outer screen and when the phone is open in landscape [hig-iphone-duo]. Use the standard components and you get this for free.
+
+### A bar with character
+
+The standard bar works, and looks like everybody's. Apple's advice is to keep bars standard and show the brand in the content. The exception it encourages is a set of your own icons [apple-brand-talk]. So take the first step that's enough:
+
+| Step | What changes | The price |
+|---|---|---|
+| 1. Accent color | The current item gets it [hig-branding] | None |
+| 2. Your own icons | A small shape from the logo returns in each of them | Quiet: people notice it at the second look |
+| 3. A marker of your own | The shape that shows the current item comes from the logo | It moves at every tap, and that can get tiring |
+| 4. One special item | The section that matters most, often search, gets its own shape | It always draws the eye, even when people are somewhere else |
+
+- **Should.** Give the sign a job. Something that only shows the brand takes room from the content [hig-branding].
+- **Should.** Change one thing only. Size, place and behavior stay as people know them [hig-branding], and so do the names and the order.
+- **Should.** Own icons are easy to recognize, belong together and stay clear when they're small [apple-brand-talk]. Test: cover the labels, and ask somebody what each one means.
+- **Should.** Keep the label under a special item. A raised button in the middle usually means an action such as "New" [mobbin-tab-bar]. Without a word, people expect that.
+- **Should.** Put a solid surface behind everything that rises over the page. Pictures that shine through a gap spoil the shape. Look at it over your busiest screen, in light and dark.
+- **Should.** Keep a moving marker under 300 ms, and switch the movement off when people want less of it ([chapter 8](08-motion-haptics-sound.md)).
+- **Consider.** Holding an item as a shortcut. Not everybody will find it, so the same thing needs a visible place too ([chapter 11](11-behavior.md#gestures)).
+- On iPhone, stop at step 2. Apple warns that homemade versions of everyday controls rarely help a brand, and can make an app look dated [apple-brand-talk].
+
+### Floating bars
+
+On iPhone, the standard bar floats above the content [hig-tab-bars]. On Android it's less clear. Google Photos has had a floating bar with a separate search circle since July 2026, and Chat and Finance have one too [google-photos-bar]. But Google's guide describes its floating toolbar as a place for controls of the current page, or for moving between related pages, not for the main sections [android-floating-toolbar].
+
+- **Should.** Use the platform's standard bar if you have no strong reason against it.
+- **Consider.** A floating bar on Android if pictures or a map gain from running on underneath. The price is less room for each item.
+- **Should.** Let the content fade out behind it, and leave enough space at the end of a list so that the last row isn't covered.
 
 ## The top bar
 
@@ -78,6 +107,14 @@ Cross-platform apps easily get this wrong, because the two systems expect differ
 ## Search
 
 - **Should.** Give search its own place in the bar if people come to look for things. On iPhone it sits at the trailing end [hig-tab-bars].
+- Apple describes two kinds [hig-search-fields]. **Consider** the one that fits how people search:
+
+| | What a tap does | Good when people |
+|---|---|---|
+| A normal tab | Opens a page with suggestions and the field at the top | Want to look around |
+| A separate button | Opens the field and the keyboard at once | Already know what they want |
+
+- **Should.** Take this from the system's own component. The look is still changing: iOS 26 moved search out of the bar, reviewers found the rest of the bar cramped [nng-liquid-glass], and the test version of iOS 26.4 put it back in two of Apple's own apps [ios-264-search].
 - **Should.** Aim for one place that finds everything, and say what's being searched: "Search your lists" [hig-searching].
 - **Should.** Show recent searches and suggestions before the first letter, and let people clear them. Others may be looking at the screen [hig-searching].
 - **Should.** Keep the search text in the field after showing results. A third of shopping apps don't [baymard-apps].
@@ -96,6 +133,7 @@ Cross-platform apps easily get this wrong, because the two systems expect differ
 
 - A bottom bar that disappears on the second level.
 - An "Add" button disguised as a tab.
+- A section disguised as an "Add" button: raised, in the middle, and without a label.
 - A close button in the only corner that can't be reached.
 - Losing the list position after opening one item.
 
@@ -105,18 +143,26 @@ Cross-platform apps easily get this wrong, because the two systems expect differ
 [android-back-design]: https://developer.android.com/design/ui/mobile/guides/patterns/predictive-back
 [android-core-quality]: https://developer.android.com/docs/quality-guidelines/core-app-quality
 [android-deep-links]: https://developer.android.com/training/app-links/create-deeplinks
+[android-floating-toolbar]: https://developer.android.com/develop/ui/compose/components/floating-toolbar
 [android-nav-design]: https://developer.android.com/design/ui/mobile/guides/layout-and-content/layout-and-nav-patterns
 [android-nav-principles]: https://developer.android.com/guide/navigation/principles
+[apple-brand-talk]: https://developer.apple.com/videos/play/wwdc2026/251/
 [apple-universal-links]: https://developer.apple.com/documentation/xcode/supporting-universal-links-in-your-app
 [baymard-apps]: https://baymard.com/research-articles/mobile-app-ux-trends
+[google-photos-bar]: https://9to5google.com/2026/07/17/google-photos-floating-bottom-bar-android/
+[hig-branding]: https://developer.apple.com/design/human-interface-guidelines/branding
 [hig-iphone-duo]: https://developer.apple.com/design/human-interface-guidelines/designing-for-iphone-duo
 [hig-modality]: https://developer.apple.com/design/human-interface-guidelines/modality
+[hig-search-fields]: https://developer.apple.com/design/human-interface-guidelines/search-fields
 [hig-searching]: https://developer.apple.com/design/human-interface-guidelines/searching
 [hig-sheets]: https://developer.apple.com/design/human-interface-guidelines/sheets
 [hig-tab-bars]: https://developer.apple.com/design/human-interface-guidelines/tab-bars
 [hig-toolbars]: https://developer.apple.com/design/human-interface-guidelines/toolbars
+[ios-264-search]: https://9to5mac.com/2026/02/23/ios-26-4-makes-two-app-updates-that-bring-back-ios-18-designs/
+[mobbin-tab-bar]: https://mobbin.com/glossary/tab-bar
 [nng-bottom-sheets]: https://www.nngroup.com/articles/bottom-sheet/
 [nng-hidden-navigation]: https://www.nngroup.com/articles/hamburger-menus/
 [nng-icons]: https://www.nngroup.com/articles/icon-usability/
+[nng-liquid-glass]: https://www.nngroup.com/articles/liquid-glass/
 [nng-menu-icon]: https://www.nngroup.com/articles/hamburger-menu-icon-recognizability/
 [nng-subnavigation]: https://www.nngroup.com/articles/mobile-subnavigation/

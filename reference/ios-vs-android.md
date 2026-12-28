@@ -33,6 +33,7 @@ Content, structure, names of things, colors, your icons and pictures, the data, 
 | Your own screen before the permission question? | Exactly one button that goes on to the question, no way out [hig-privacy] | People must be able to say no there [android-permissions] | Build it twice, or explain it in the normal screen and skip the extra one |
 | An app for the biggest screens? | iPad and iPhone Duo through size classes [hig-layout] | Window size classes [android-window-classes] | Lay out by the window, never by the device |
 | Asking for a rating | At a good moment, a week or two apart [hig-ratings] | No question before it, no button [android-review-prompt] | Follow the stricter rule on both: no question, no button |
+| A floating bar for the main sections? | Yes, it's the standard [hig-tab-bars] | Its floating toolbar is meant for the current page [android-floating-toolbar], yet Google Photos uses such a bar [google-photos-bar] | The standard bar on both. Floating on Android only with a good reason |
 | Smallest target | 44 pt [hig-accessibility] | 48 dp [android-core-quality] | 48 on both. It costs nothing |
 | Smallest text | 11 pt [hig-typography] | 12 sp for reading text [android-accessibility-design] | 12 on both |
 | Deleting the account | In the app [apple-deletion] | In the app and on the web [play-deletion] | Both |
@@ -58,6 +59,7 @@ Neither system lets an app run whenever it likes. Plan so that nothing breaks if
 [android-accessibility-design]: https://developer.android.com/design/ui/mobile/guides/foundations/accessibility
 [android-background]: https://developer.android.com/develop/background-work/background-tasks
 [android-core-quality]: https://developer.android.com/docs/quality-guidelines/core-app-quality
+[android-floating-toolbar]: https://developer.android.com/develop/ui/compose/components/floating-toolbar
 [android-live-updates]: https://developer.android.com/develop/ui/views/notifications/live-update
 [android-nav-design]: https://developer.android.com/design/ui/mobile/guides/layout-and-content/layout-and-nav-patterns
 [android-notification-design]: https://developer.android.com/design/ui/mobile/guides/home-screen/notifications
@@ -67,6 +69,7 @@ Neither system lets an app run whenever it likes. Plan so that nothing breaks if
 [android-window-classes]: https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes
 [apple-background]: https://developer.apple.com/documentation/backgroundtasks/choosing-background-strategies-for-your-app
 [apple-deletion]: https://developer.apple.com/support/offering-account-deletion-in-your-app/
+[google-photos-bar]: https://9to5google.com/2026/07/17/google-photos-floating-bottom-bar-android/
 [hig-accessibility]: https://developer.apple.com/design/human-interface-guidelines/accessibility
 [hig-action-sheets]: https://developer.apple.com/design/human-interface-guidelines/action-sheets
 [hig-dark-mode]: https://developer.apple.com/design/human-interface-guidelines/dark-mode

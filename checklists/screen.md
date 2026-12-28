@@ -28,6 +28,7 @@ Go through this for every new or changed screen, on a real phone.
 - [ ] With the keyboard open, the field and the button are visible
 - [ ] Largest text size: nothing cut off
 - [ ] Light and dark
+- [ ] Everything that floats or rises over the page stays clear on the busiest picture
 - [ ] Longer language, and right to left
 
 ## Touch

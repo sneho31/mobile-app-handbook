@@ -65,7 +65,7 @@ What dark mode doesn't do: it isn't easier to read. People with normal eyesight 
 
 - **Should.** Put a visible label next to an icon. Very few icons are understood by everyone [nng-icons].
 - The five-second rule: if you can't think of an icon for something within five seconds, a picture won't explain it. Use a word [nng-icons].
-- **Should.** Use the platform's own icon set, one style throughout.
+- **Should.** Use the platform's own icon set, one style throughout. A set of your own is fine if every icon is easy to recognize, matches the others and stays clear when it's small. For common actions such as sharing, keep the symbol that people know from that platform [apple-brand-talk].
 - **Should.** Don't put text inside images. It can't be enlarged, translated or read aloud. A fifth of shopping apps show image text that's too hard to read [baymard-apps].
 - **Should.** Reserve the space for a picture before it loads, so that nothing jumps.
 - **Should.** Look at your pictures on several real phones. What's sharp on your computer can be blurred, stretched or cropped there [hig-images].
@@ -99,7 +99,17 @@ What dark mode doesn't do: it isn't easier to read. People with normal eyesight 
 
 - **Should.** Show it through the accent color, the writing, the pictures and one or two special moments.
 - **Should.** Don't put the logo on every screen, and don't make the launch screen an advertisement [hig-branding].
-- **Should.** Don't redraw standard controls. People know how those work.
+- **Should.** A shape from the logo may appear in the interface if it does a job there, such as marking where people are. How to do that in the bottom bar: [chapter 3](03-navigation.md#a-bar-with-character).
+- **Should.** Don't redraw standard controls. People know how those work, and homemade ones can make an app look dated [apple-brand-talk].
+
+### Choosing between designs
+
+- **Should.** Compare versions that work, on the app's real screens. A drawing doesn't show what gets annoying at the tenth tap.
+- **Should.** Put today's version next to the new ones. Sometimes it wins.
+- **Should.** Show each one in light and dark, and over the busiest screen, not only the prettiest.
+- **Should.** Try them on a phone, in the hand.
+- **Should.** Write down the price of each one, and which you'd take. Three to five are enough.
+- **Consider.** A small web page with real screenshots behind working parts. It's quick to make and opens on any phone. Build only the winner into the app.
 
 ## Signs of a careless app
 
@@ -110,7 +120,7 @@ A checklist for a look at screenshots, adapted from Expo's list of tells [expo-n
 - [ ] The same 16 of padding everywhere, so nothing belongs together
 - [ ] Emoji used as icons
 - [ ] A large purple gradient with a greeting, and the task below the fold
-- [ ] A floating pill instead of the platform's tab bar
+- [ ] A homemade floating pill instead of the platform's bar, only because others have one ([when it makes sense](03-navigation.md#floating-bars))
 - [ ] A homemade title bar that lost the back swipe
 - [ ] Items that slide in one after another, on every visit
 - [ ] "No items yet" flashing up while the list is still loading
@@ -124,6 +134,7 @@ A checklist for a look at screenshots, adapted from Expo's list of tells [expo-n
 [android-core-quality]: https://developer.android.com/docs/quality-guidelines/core-app-quality
 [android-m3]: https://developer.android.com/develop/ui/compose/designsystems/material3
 [android-themes]: https://developer.android.com/design/ui/mobile/guides/styles/themes
+[apple-brand-talk]: https://developer.apple.com/videos/play/wwdc2026/251/
 [apple-liquid-glass]: https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass
 [baymard-apps]: https://baymard.com/research-articles/mobile-app-ux-trends
 [design-tokens]: https://www.designtokens.org/tr/2025.10/format/

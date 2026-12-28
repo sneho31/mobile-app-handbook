@@ -1,0 +1,617 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "A neutral starting set. The px values mean dp on Android and pt on iPhone. Text sizes grow with the person's setting. Check colors with: python tools/contrast.py",
+  "color": {
+    "$type": "color",
+    "light": {
+      "background": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9843,
+            0.9843,
+            0.9922
+          ],
+          "hex": "#fbfbfd"
+        },
+        "$description": "The page itself"
+      },
+      "surface": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "hex": "#ffffff"
+        },
+        "$description": "Cards, lists, sheets"
+      },
+      "surface-raised": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9412,
+            0.9451,
+            0.9569
+          ],
+          "hex": "#f0f1f4"
+        },
+        "$description": "Fields, chips, a selected row"
+      },
+      "text": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.102,
+            0.1098,
+            0.1176
+          ],
+          "hex": "#1a1c1e"
+        },
+        "$description": "Reading text and titles"
+      },
+      "text-secondary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3412,
+            0.3608,
+            0.3882
+          ],
+          "hex": "#575c63"
+        },
+        "$description": "Details, hints, times"
+      },
+      "accent": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0431,
+            0.3412,
+            0.8157
+          ],
+          "hex": "#0b57d0"
+        },
+        "$description": "What people can tap. Change this one first to make the app yours"
+      },
+      "on-accent": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "hex": "#ffffff"
+        },
+        "$description": "Text and icons on the accent color"
+      },
+      "line": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8667,
+            0.8784,
+            0.898
+          ],
+          "hex": "#dde0e5"
+        },
+        "$description": "Thin separators. Decoration only, so contrast doesn't matter"
+      },
+      "outline": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4549,
+            0.4784,
+            0.5137
+          ],
+          "hex": "#747a83"
+        },
+        "$description": "Borders that people need to see, such as those of a field"
+      },
+      "focus": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0431,
+            0.3412,
+            0.8157
+          ],
+          "hex": "#0b57d0"
+        },
+        "$description": "The ring around what the keyboard is on"
+      },
+      "danger": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.702,
+            0.149,
+            0.1176
+          ],
+          "hex": "#b3261e"
+        },
+        "$description": "Errors and deleting. Always with an icon or a word"
+      },
+      "on-danger": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "hex": "#ffffff"
+        },
+        "$description": "Text and icons on the danger color"
+      },
+      "success": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1059,
+            0.4196,
+            0.2275
+          ],
+          "hex": "#1b6b3a"
+        },
+        "$description": "Done. Always with an icon or a word"
+      },
+      "warning": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5412,
+            0.3137,
+            0.0
+          ],
+          "hex": "#8a5000"
+        },
+        "$description": "Careful. Always with an icon or a word"
+      }
+    },
+    "dark": {
+      "background": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0667,
+            0.0745,
+            0.0863
+          ],
+          "hex": "#111316"
+        },
+        "$description": "The page itself"
+      },
+      "surface": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1059,
+            0.1176,
+            0.1333
+          ],
+          "hex": "#1b1e22"
+        },
+        "$description": "Cards, lists, sheets"
+      },
+      "surface-raised": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1569,
+            0.1725,
+            0.1922
+          ],
+          "hex": "#282c31"
+        },
+        "$description": "Fields, chips, a selected row"
+      },
+      "text": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.902,
+            0.9059,
+            0.9176
+          ],
+          "hex": "#e6e7ea"
+        },
+        "$description": "Reading text and titles"
+      },
+      "text-secondary": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6627,
+            0.6863,
+            0.7176
+          ],
+          "hex": "#a9afb7"
+        },
+        "$description": "Details, hints, times"
+      },
+      "accent": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6588,
+            0.7804,
+            0.9804
+          ],
+          "hex": "#a8c7fa"
+        },
+        "$description": "What people can tap. Change this one first to make the app yours"
+      },
+      "on-accent": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0235,
+            0.1804,
+            0.4353
+          ],
+          "hex": "#062e6f"
+        },
+        "$description": "Text and icons on the accent color"
+      },
+      "line": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2118,
+            0.2314,
+            0.2588
+          ],
+          "hex": "#363b42"
+        },
+        "$description": "Thin separators. Decoration only, so contrast doesn't matter"
+      },
+      "outline": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.549,
+            0.5765,
+            0.6157
+          ],
+          "hex": "#8c939d"
+        },
+        "$description": "Borders that people need to see, such as those of a field"
+      },
+      "focus": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6588,
+            0.7804,
+            0.9804
+          ],
+          "hex": "#a8c7fa"
+        },
+        "$description": "The ring around what the keyboard is on"
+      },
+      "danger": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.949,
+            0.7216,
+            0.7098
+          ],
+          "hex": "#f2b8b5"
+        },
+        "$description": "Errors and deleting. Always with an icon or a word"
+      },
+      "on-danger": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3765,
+            0.0784,
+            0.0627
+          ],
+          "hex": "#601410"
+        },
+        "$description": "Text and icons on the danger color"
+      },
+      "success": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5608,
+            0.8471,
+            0.6588
+          ],
+          "hex": "#8fd8a8"
+        },
+        "$description": "Done. Always with an icon or a word"
+      },
+      "warning": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9608,
+            0.7608,
+            0.4196
+          ],
+          "hex": "#f5c26b"
+        },
+        "$description": "Careful. Always with an icon or a word"
+      }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "xs": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "Inside a group, between an icon and its label"
+    },
+    "s": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "Between related things"
+    },
+    "m": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "Inside rows and buttons"
+    },
+    "l": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$description": "Side margins on a phone"
+    },
+    "xl": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "Between groups"
+    },
+    "xxl": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
+      "$description": "Between sections"
+    },
+    "xxxl": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
+      "$description": "Around an empty state"
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "target": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      },
+      "$description": "The smallest area that reacts to a finger, on both platforms"
+    },
+    "icon": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "An icon in a bar or a row"
+    },
+    "text-width": {
+      "$value": {
+        "value": 640,
+        "unit": "px"
+      },
+      "$description": "The widest a column of text gets on a large window"
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "small": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "Fields, chips"
+    },
+    "medium": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "Buttons, cards"
+    },
+    "large": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "Sheets, dialogs"
+    }
+  },
+  "font": {
+    "system": {
+      "$type": "fontFamily",
+      "$value": [
+        "system-ui",
+        "sans-serif"
+      ],
+      "$description": "San Francisco on iPhone, Roboto or the maker's typeface on Android"
+    }
+  },
+  "text": {
+    "$type": "typography",
+    "title-large": {
+      "$value": {
+        "fontFamily": "{font.system}",
+        "fontSize": {
+          "value": 28,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.286
+      },
+      "$description": "The name of a main screen. iPhone: Title 1. Android: headline medium"
+    },
+    "title": {
+      "$value": {
+        "fontFamily": "{font.system}",
+        "fontSize": {
+          "value": 20,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.3
+      },
+      "$description": "A section or a sheet. iPhone: Title 3. Android: title large"
+    },
+    "title-small": {
+      "$value": {
+        "fontFamily": "{font.system}",
+        "fontSize": {
+          "value": 17,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.294
+      },
+      "$description": "A row or a card. iPhone: Headline. Android: title medium"
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "{font.system}",
+        "fontSize": {
+          "value": 17,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.412
+      },
+      "$description": "Reading. iPhone: Body. Android: body large at 16"
+    },
+    "body-small": {
+      "$value": {
+        "fontFamily": "{font.system}",
+        "fontSize": {
+          "value": 15,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.333
+      },
+      "$description": "Details. iPhone: Subhead. Android: body medium at 14"
+    },
+    "label": {
+      "$value": {
+        "fontFamily": "{font.system}",
+        "fontSize": {
+          "value": 15,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.333
+      },
+      "$description": "Buttons. iPhone: the button's own style. Android: label large at 14"
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": "{font.system}",
+        "fontSize": {
+          "value": 12,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.333
+      },
+      "$description": "The smallest text. Never below this"
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "tap": {
+      "$value": {
+        "value": 100,
+        "unit": "ms"
+      },
+      "$description": "A switch, a checkbox, a pressed button"
+    },
+    "sheet": {
+      "$value": {
+        "value": 250,
+        "unit": "ms"
+      },
+      "$description": "A sheet, a dialog, a menu"
+    },
+    "large": {
+      "$value": {
+        "value": 400,
+        "unit": "ms"
+      },
+      "$description": "The longest there is: a movement across a large screen"
+    }
+  },
+  "easing": {
+    "$type": "cubicBezier",
+    "enter": {
+      "$value": [
+        0,
+        0,
+        0.2,
+        1
+      ],
+      "$description": "Fast at first, then slowing down"
+    },
+    "leave": {
+      "$value": [
+        0.4,
+        0,
+        1,
+        1
+      ],
+      "$description": "Slow at first, then speeding up"
+    }
+  }
+}

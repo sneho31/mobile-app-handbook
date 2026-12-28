@@ -15,7 +15,7 @@ Which ready-made skills for mobile development are worth installing. Read in ful
 | **petrkindlmann/qa-skills** mobile-testing | Choosing a test tool | A fair comparison of Appium, Detox, Maestro and Patrol | Only once there's something to test |
 | **tovimx** maestro | Expo with Maestro | Practical | Its setup notes assume a Mac |
 
-To install one, from inside the project's folder (PowerShell). It asks before it installs, so read what it lists:
+To install one, type this yourself in a terminal, inside the project's folder (PowerShell). It then lets you choose the skills and asks before it installs. When a coding assistant runs the same command, the tool notices and installs without asking [skills-cli]. So the assistant has to ask you first.
 
 ```powershell
 $env:DISABLE_TELEMETRY = '1'
@@ -44,3 +44,6 @@ A skill is a set of instructions that your assistant will follow, sometimes with
 - [ ] Is it newer than the last big change of the framework?
 - [ ] Does another installed skill already do the job? Two that disagree are worse than none
 - [ ] Is there a license?
+
+<!-- links: written by tools/check.py --fix -->
+[skills-cli]: https://github.com/vercel-labs/skills

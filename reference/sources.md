@@ -328,6 +328,7 @@ Every claim in the handbook points to a row here by its short name, for example 
 | Name | Source | Kind | Checked |
 |---|---|---|---|
 | flutter-release | [Flutter 3.50](https://flutter.dev/blog/whats-new-in-flutter-3-50) | docs | 2026-12-28 |
+| skills-cli | [skills: the tool that installs skills](https://github.com/vercel-labs/skills) | docs | 2026-12-28 |
 | flutter-platforms | [Flutter supported platforms](https://docs.flutter.dev/reference/supported-platforms) | docs | 2026-12-28 |
 | flutter-adapt | [Flutter platform adaptations](https://docs.flutter.dev/platform-integration/platform-adaptations) | docs | 2026-12-28 |
 | flutter-architecture | [Flutter architecture recommendations](https://docs.flutter.dev/app-architecture/recommendations) | guideline | 2026-12-28 |

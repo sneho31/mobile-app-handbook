@@ -2,7 +2,7 @@
 
 How a good app for iPhone and Android looks and behaves, and how to build, test and release one. Made to be reused: open it at the start of every new app, and add to it whenever an app teaches us something.
 
-It rests on over 270 sources: Apple's and Google's own guidelines, the store rules, usability studies, academic papers, and security and accessibility standards. Claims link to where they come from.
+It rests on about 300 sources: Apple's and Google's own guidelines, the store rules, usability studies, academic papers, and security and accessibility standards. Claims link to where they come from.
 
 ## Start here
 
@@ -57,6 +57,7 @@ Each chapter opens with the short version. The rest is detail for when you need 
 | 18 | [Money](guide/18-money.md) | What goes through the store, fees, the page where people buy |
 | 19 | [Testing](guide/19-testing.md) | Which tests, which phones |
 | 20 | [Release, and what comes after](guide/20-release-and-after.md) | Timeline, rejections, slow release, "Please update" |
+| 21 | [Settings and detail pages](guide/21-settings-and-detail-pages.md) | Two screens that fill up by themselves, and how to keep them calm |
 
 ## Everything else
 

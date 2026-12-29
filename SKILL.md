@@ -18,6 +18,7 @@ Open only what the task needs: usually this page and one or two others. Each cha
 | Layout, tablets, foldables, safe areas, target sizes, keyboard and mouse | [guide/04-layout-and-touch.md](guide/04-layout-and-touch.md) |
 | Text sizes, colors, dark mode, icons | [guide/05-visual-design.md](guide/05-visual-design.md), [templates/design-tokens.json](templates/design-tokens.json) |
 | Buttons, lists, menus, dialogs, charts | [guide/06-components.md](guide/06-components.md) |
+| The settings, a page about one thing (film, product, recipe), a page that feels too full, scores and logos of other services | [guide/21-settings-and-detail-pages.md](guide/21-settings-and-detail-pages.md) |
 | Forms, keyboards, autofill, error messages | [guide/07-forms-and-input.md](guide/07-forms-and-input.md) |
 | Animation, vibration, sound | [guide/08-motion-haptics-sound.md](guide/08-motion-haptics-sound.md) |
 | Wording, translation, right to left | [guide/09-writing-and-languages.md](guide/09-writing-and-languages.md) |

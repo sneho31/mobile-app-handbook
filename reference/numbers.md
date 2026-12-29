@@ -79,7 +79,8 @@ These are the stable ones. Dates are in [deadlines.md](deadlines.md), framework 
 |---|---|
 | Main sections in the bottom bar | 3 to 5 [android-nav-design] |
 | Title in the top bar, iPhone | Under 15 characters [hig-toolbars] |
-| Settings on one screen | Fewer than 15 [android-settings] |
+| Settings on one screen ([chapter 21](../guide/21-settings-and-detail-pages.md)) | Fewer than 15 [android-settings] |
+| Levels that hide something | At most 2 [nng-progressive-disclosure] |
 | Actions in a notification, Android | Up to 3 [android-notification-design] |
 
 ## Icons and pictures ([chapter 5](../guide/05-visual-design.md), [chapter 20](../guide/20-release-and-after.md))
@@ -131,6 +132,7 @@ These are the stable ones. Dates are in [deadlines.md](deadlines.md), framework 
 [hig-typography]: https://developer.apple.com/design/human-interface-guidelines/typography
 [nng-animation]: https://www.nngroup.com/articles/animation-duration/
 [nng-progress]: https://www.nngroup.com/articles/progress-indicators/
+[nng-progressive-disclosure]: https://www.nngroup.com/articles/progressive-disclosure/
 [nng-response-times]: https://www.nngroup.com/articles/response-times-3-important-limits/
 [nng-touch-targets]: https://www.nngroup.com/articles/touch-target-size/
 [play-listing]: https://support.google.com/googleplay/android-developer/answer/13393723

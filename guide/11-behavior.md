@@ -126,10 +126,7 @@ Sources: [android-state], [apple-state]
 
 ## Settings
 
-- **Should.** Good defaults first. Every setting is a decision you hand over to people [hig-settings].
-- **Should.** Put an option where it's used, such as sorting above the list, and only the rest under Settings [hig-settings].
-- **Should.** Changes take effect at once.
-- **Should.** From about 15 settings, split them into groups on their own screens [android-settings].
+What belongs there, and how the page looks: [chapter 21](21-settings-and-detail-pages.md).
 
 ## Common mistakes
 
@@ -143,7 +140,6 @@ Sources: [android-state], [apple-state]
 <!-- links: written by tools/check.py --fix -->
 [android-background]: https://developer.android.com/develop/background-work/background-tasks
 [android-core-quality]: https://developer.android.com/docs/quality-guidelines/core-app-quality
-[android-settings]: https://developer.android.com/design/ui/mobile/guides/patterns/settings
 [android-state]: https://developer.android.com/topic/libraries/architecture/saving-states
 [apple-background]: https://developer.apple.com/documentation/backgroundtasks/choosing-background-strategies-for-your-app
 [apple-state]: https://developer.apple.com/documentation/swiftui/restoring-your-app-s-state-with-swiftui
@@ -154,7 +150,6 @@ Sources: [android-state], [apple-state]
 [hig-loading]: https://developer.apple.com/design/human-interface-guidelines/loading
 [hig-multitasking]: https://developer.apple.com/design/human-interface-guidelines/multitasking
 [hig-progress]: https://developer.apple.com/design/human-interface-guidelines/progress-indicators
-[hig-settings]: https://developer.apple.com/design/human-interface-guidelines/settings
 [hig-undo]: https://developer.apple.com/design/human-interface-guidelines/undo-and-redo
 [nng-confirmations]: https://www.nngroup.com/articles/confirmation-dialog/
 [nng-empty-states]: https://www.nngroup.com/articles/empty-state-interface-design/

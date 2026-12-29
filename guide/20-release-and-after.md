@@ -61,7 +61,7 @@ If it's rejected, read the exact clause, fix it, and answer politely. If you thi
 - **Must.** Let Google keep the app's signing key (Play App Signing). If you lose the upload key, it can be replaced. If you keep the signing key yourself and lose it, you can never update the app again [android-signing].
 - **Must.** Store keys, certificates and passwords in a password manager, not in the repository.
 - **Must.** Raise the version code with every upload. Google never accepts the same one twice [android-versioning].
-- **Should.** Give people a version they can read, such as 1.4.0, and show it in the settings.
+- **Should.** Give people a version they can read, such as 1.4.0, and show it under "About" in the settings ([chapter 21](21-settings-and-detail-pages.md)).
 
 ## Release slowly
 

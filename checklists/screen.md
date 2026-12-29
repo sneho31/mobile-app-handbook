@@ -7,6 +7,8 @@ Go through this for every new or changed screen, on a real phone.
 - [ ] It has one main job, and you can say it in a sentence
 - [ ] The title names the place, not the app
 - [ ] The main action is easy to see and to reach
+- [ ] Nothing is said twice, and there's only one picture of the same thing ([chapter 21](../guide/21-settings-and-detail-pages.md))
+- [ ] The main button makes sense in every state, also for something that isn't available yet
 
 ## States
 

@@ -54,7 +54,7 @@ Every claim in the handbook points to a row here by its short name, for example 
 | hig-onboarding | [Onboarding](https://developer.apple.com/design/human-interface-guidelines/onboarding) | guideline | 2026-12-28 |
 | hig-help | [Offering help](https://developer.apple.com/design/human-interface-guidelines/offering-help) | guideline | 2026-12-28 |
 | hig-ratings | [Ratings and reviews](https://developer.apple.com/design/human-interface-guidelines/ratings-and-reviews) | guideline | 2026-12-28 |
-| hig-settings | [Settings](https://developer.apple.com/design/human-interface-guidelines/settings) | guideline | 2026-12-28 |
+| hig-settings | [Settings](https://developer.apple.com/design/human-interface-guidelines/settings) | guideline | 2026-12-29 |
 | hig-accounts | [Managing accounts](https://developer.apple.com/design/human-interface-guidelines/managing-accounts) | guideline | 2026-12-28 |
 | hig-privacy | [Privacy](https://developer.apple.com/design/human-interface-guidelines/privacy) | guideline | 2026-12-28 |
 | hig-undo | [Undo and redo](https://developer.apple.com/design/human-interface-guidelines/undo-and-redo) | guideline | 2026-12-28 |
@@ -151,7 +151,8 @@ Every claim in the handbook points to a row here by its short name, for example 
 | android-notification-design | [Notification design](https://developer.android.com/design/ui/mobile/guides/home-screen/notifications) | guideline | 2026-12-28 |
 | android-notification-permission | [Notification runtime permission](https://developer.android.com/develop/ui/views/notifications/notification-permission) | rule | 2026-12-28 |
 | android-live-updates | [Live Update notifications](https://developer.android.com/develop/ui/views/notifications/live-update) | guideline | 2026-12-28 |
-| android-settings | [Settings design](https://developer.android.com/design/ui/mobile/guides/patterns/settings) | guideline | 2026-12-28 |
+| android-settings | [Settings design](https://developer.android.com/design/ui/mobile/guides/patterns/settings) | guideline | 2026-12-29 |
+| android-settings-system | [Settings guidelines of Android's own project](https://source.android.com/docs/core/settings/settings-guidelines) | guideline | 2026-12-29 |
 | android-passkeys-design | [Passkeys design](https://developer.android.com/design/ui/mobile/guides/patterns/passkeys) | guideline | 2026-12-28 |
 | android-restore-credentials | [Restore Credentials](https://developer.android.com/identity/sign-in/restore-credentials) | docs | 2026-12-28 |
 | android-permissions | [Request runtime permissions](https://developer.android.com/training/permissions/requesting) | guideline | 2026-12-28 |
@@ -253,7 +254,12 @@ Every claim in the handbook points to a row here by its short name, for example 
 | nng-liquid-glass | [Liquid Glass criticism](https://www.nngroup.com/articles/liquid-glass/) | expert | 2026-12-28 |
 | nng-push | [Push notifications](https://www.nngroup.com/articles/push-notification/) | expert | 2026-12-28 |
 | nng-permissions | [Permission requests](https://www.nngroup.com/articles/permission-requests/) | expert | 2026-12-28 |
-| nng-icons | [Icon usability](https://www.nngroup.com/articles/icon-usability/) | expert | 2026-12-28 |
+| nng-icons | [Icon usability](https://www.nngroup.com/articles/icon-usability/) | expert | 2026-12-29 |
+| nng-common-region | [Common region: containers create groupings](https://www.nngroup.com/articles/common-region/) | expert | 2026-12-29 |
+| nng-progressive-disclosure | [Progressive disclosure](https://www.nngroup.com/articles/progressive-disclosure/) | expert | 2026-12-29 |
+| nng-minimalism | [Aesthetic and minimalist design](https://www.nngroup.com/articles/aesthetic-minimalist-design/) | expert | 2026-12-29 |
+| nng-accordions | [Accordions on mobile](https://www.nngroup.com/articles/mobile-accordions/) | expert | 2026-12-29 |
+| nng-headings | [The layer-cake pattern: how people scan headings](https://www.nngroup.com/articles/layer-cake-pattern-scanning/) | expert | 2026-12-29 |
 | nng-forms | [Reducing cognitive load in forms](https://www.nngroup.com/articles/4-principles-reduce-cognitive-load/) | expert | 2026-12-28 |
 | nng-input | [Mobile input checklist](https://www.nngroup.com/articles/mobile-input-checklist/) | expert | 2026-12-28 |
 | nng-mobile-ux | [Mobile user experience: limitations and strengths (151 people over 7 years)](https://www.nngroup.com/articles/mobile-ux/) | study | 2026-12-28 |
@@ -264,6 +270,9 @@ Every claim in the handbook points to a row here by its short name, for example 
 | baymard-keyboards | [Mobile touch keyboards](https://baymard.com/blog/mobile-touch-keyboards) | study | 2026-12-28 |
 | baymard-fields | [Input fields](https://baymard.com/blog/input-fields) | study | 2026-12-28 |
 | baymard-validation | [Inline form validation](https://baymard.com/blog/inline-form-validation) | study | 2026-12-28 |
+| baymard-subpages | [Subpages within the product page (2020)](https://baymard.com/blog/avoid-using-subpages) | study | 2026-12-29 |
+| baymard-tabs | [Horizontal tabs on product pages](https://baymard.com/blog/avoid-horizontal-tabs) | study | 2026-12-29 |
+| baymard-ratings | [Number of ratings next to the average](https://baymard.com/blog/user-perception-of-product-ratings) | study | 2026-12-29 |
 | hoober-holding | [How do users really hold mobile devices? (1,333 people, 2013)](https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php) | study | 2026-12-28 |
 | hoober-touch | [Design for fingers, touch, and people (three parts, 2017)](https://www.uxmatters.com/mt/archives/2017/03/design-for-fingers-touch-and-people-part-1.php) | expert | 2026-12-28 |
 | google-expressive | [Google's research behind Material 3 Expressive (46 studies of its own design)](https://design.google/library/expressive-material-design-google-research) | study | 2026-12-28 |
@@ -288,6 +297,8 @@ Every claim in the handbook points to a row here by its short name, for example 
 | study-piepenbrock-2013 | [Piepenbrock et al.: light and dark display modes](https://doi.org/10.1080/00140139.2013.790485) | study | 2026-12-28 |
 | study-dash-2021 | [Dash and Hu: how much battery dark mode saves](https://doi.org/10.1145/3458864.3467682) | study | 2026-12-28 |
 | study-dark-patterns-2023 | [Dark patterns in 200 Japanese mobile apps](https://doi.org/10.1145/3544548.3580942) | study | 2026-12-28 |
+| study-tuch-2012 | [Visual complexity and first impressions of websites (119 screenshots, summary read)](https://research.google/pubs/the-role-of-visual-complexity-and-prototypicality-regarding-first-impression-of-websites-working-towards-understanding-aesthetic-judgments/) | study | 2026-12-29 |
+| study-hidden-settings-2019 | [Hidden privacy settings in mobile apps (100,000 apps, summary read)](https://doi.org/10.1109/sp.2019.00054) | study | 2026-12-29 |
 
 ## Standards, law and security
 
@@ -318,6 +329,8 @@ Every claim in the handbook points to a row here by its short name, for example 
 | design-tokens | [Design Tokens format 2025.10](https://www.designtokens.org/tr/2025.10/format/) | standard | 2026-12-28 |
 | google-writing | [Material Design: writing (first edition)](https://m1.material.io/style/writing.html) | guideline | 2026-12-28 |
 | google-oss-notices | [Include open source notices](https://developers.google.com/android/guides/opensource) | docs | 2026-12-28 |
+| imdb-conditions | [IMDb conditions of use](https://m.imdb.com/conditions) | rule | 2026-12-29 |
+| simkl-rules | [Simkl API rules](https://api.simkl.org/api-rules) | rule | 2026-12-29 |
 | maestro | [Maestro](https://docs.maestro.dev/) | docs | 2026-12-28 |
 | node-simctl | [node-simctl: the iPhone simulator's commands in an open-source tool](https://github.com/appium/node-simctl) | docs | 2026-12-28 |
 | adjust-retention | [Adjust: how many people come back](https://www.adjust.com/blog/what-makes-a-good-retention-rate/) | industry | 2026-12-28 |

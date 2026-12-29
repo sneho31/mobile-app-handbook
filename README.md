@@ -97,5 +97,12 @@ Good moments: before each release, in April and August when the stores raise the
 
 This handbook isn't legal advice, and it isn't a tutorial for any framework.
 
+## License
+
+- **The handbook**, meaning everything outside [tools/](tools/): [CC BY 4.0](LICENSE). Share it, change it and use it in paid work too, as long as you name sneho31, link to this repository and the license, and say what you changed.
+- **The scripts** in [tools/](tools/): [MIT](tools/LICENSE).
+
+The pages we link to belong to their owners.
+
 <!-- links: written by tools/check.py --fix -->
 [hig-tab-bars]: https://developer.apple.com/design/human-interface-guidelines/tab-bars

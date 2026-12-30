@@ -26,6 +26,7 @@ Go through this for every new or changed screen, on a real phone.
 
 - [ ] Smallest phone, and a wide window
 - [ ] Landscape
+- [ ] A tall header folds and opens completely, and is folded in landscape and with the keyboard open ([chapter 3](../guide/03-navigation.md#a-tall-header-that-folds))
 - [ ] Nothing under the camera, the bars or the rounded corners
 - [ ] With the keyboard open, the field and the button are visible
 - [ ] Largest text size: nothing cut off

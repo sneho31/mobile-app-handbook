@@ -66,6 +66,29 @@ On iPhone, the standard bar floats above the content [hig-tab-bars]. On Android 
 - **Should.** Use the standard back and close symbols [hig-toolbars].
 - **Consider.** Move everything that's rarely used into an overflow menu.
 
+### A tall header that folds
+
+Samsung's own apps start with a lot of empty space. The title stands large in the middle of it, and the content begins far down the screen. Scroll, and the header folds into a normal bar [samsung-app-bar]. On two Samsung screens we measured, the content began at about 40% of the height.
+
+The idea behind it: the top of the screen is for looking, the rest is for touching [samsung-layout]. The first rows and the buttons come down to where people touch most accurately anyway ([chapter 4](04-layout-and-touch.md#forget-the-thumb-zone-map)). The price is that the first screen shows less, so use it because it fits your app, not because it looks modern.
+
+How it's built:
+
+- **Should.** Two states, open and folded, and nothing in between. When the finger lifts, the header moves on to the nearer one, or in the direction of the flick.
+- **Should.** Keep the row with Back and the buttons at the lower edge of the open header [samsung-app-bar]. At the top edge they'd be farther away than before, and the whole point is lost.
+- **Should.** Open the header only when the list is back at its top. Samsung's text says that it opens when people scroll up [samsung-app-bar]. Android has both kinds ready-made: `enterAlways` opens at once, and `exitUntilCollapsed` waits for the top [android-app-bars]. Apple's large title waits for the top, too [hig-toolbars]. With a header this tall, the first kind would push the content away in the middle of reading.
+- **Should.** Bring it back as people left it, open or folded [samsung-app-bar].
+- **Should.** Keep buttons and links out of the empty space. A title is enough, with one line below it if there's news, such as "3 new" [samsung-layout].
+- **Should.** At most three buttons in the row [samsung-app-bar].
+- **Should.** Keep it folded when there's no room to spare: in low windows, with the keyboard open, with search results, and with very large text.
+- **Should.** Say the title once to screen readers. It's drawn twice, large and small, but it's one heading.
+- **Must.** Let the list end above the bottom of the window in both states. Screen readers and keyboards scroll without a finger, so the header may still be open when they reach the last row.
+- **Consider.** Limiting the open height, so that a tablet doesn't start with half a page of nothing.
+
+Where it doesn't fit: pages that open with a picture (the picture already is the space for looking, and Samsung cuts it off with a straight line [samsung-layout]), games, forms that must fit on one screen, sheets, and pages where the result of a tap has to be seen at once. On iPhone, use the system's large title instead [hig-toolbars].
+
+Test it with a short drag, a long drag, a flick down to the end and back, and a list that's too short to scroll.
+
 ## Back
 
 Cross-platform apps easily get this wrong, because the two systems expect different things.
@@ -132,6 +155,7 @@ Cross-platform apps easily get this wrong, because the two systems expect differ
 ## Common mistakes
 
 - A bottom bar that disappears on the second level.
+- A tall header that stops halfway, or that opens in the middle of a list.
 - An "Add" button disguised as a tab.
 - A section disguised as an "Add" button: raised, in the middle, and without a label.
 - A close button in the only corner that can't be reached.
@@ -139,6 +163,7 @@ Cross-platform apps easily get this wrong, because the two systems expect differ
 
 <!-- links: written by tools/check.py --fix -->
 [android-16]: https://developer.android.com/about/versions/16/behavior-changes-16
+[android-app-bars]: https://developer.android.com/develop/ui/compose/components/app-bars
 [android-app-links]: https://developer.android.com/training/app-links/about
 [android-back-design]: https://developer.android.com/design/ui/mobile/guides/patterns/predictive-back
 [android-core-quality]: https://developer.android.com/docs/quality-guidelines/core-app-quality
@@ -166,3 +191,5 @@ Cross-platform apps easily get this wrong, because the two systems expect differ
 [nng-liquid-glass]: https://www.nngroup.com/articles/liquid-glass/
 [nng-menu-icon]: https://www.nngroup.com/articles/hamburger-menu-icon-recognizability/
 [nng-subnavigation]: https://www.nngroup.com/articles/mobile-subnavigation/
+[samsung-app-bar]: https://developer.samsung.com/one-ui/comp/app-bar.html
+[samsung-layout]: https://developer.samsung.com/one-ui/layout/basic.html

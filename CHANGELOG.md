@@ -2,6 +2,10 @@
 
 Newest first. Only what changes how we build: new or different rules, not typing errors.
 
+## 2026-12-30
+
+- New in [chapter 3](guide/03-navigation.md#a-tall-header-that-folds): the tall header of Samsung's apps, which folds into a bar when you scroll. When it fits, how to build it, and where it does harm.
+
 ## 2026-12-29
 
 - New [chapter 21](guide/21-settings-and-detail-pages.md): settings and pages about one thing. Rows show what's set instead of describing themselves, groups share a background, a detail page says each thing once, and long pages use headings or closed sections instead of tabs. The short part on settings in chapter 11 moved there.

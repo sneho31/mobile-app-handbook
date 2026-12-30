@@ -12,6 +12,7 @@ Content, structure, names of things, colors, your icons and pictures, the data, 
 |---|---|---|
 | Main sections | Tab bar at the bottom [hig-tab-bars] | Navigation bar at the bottom, a rail at the side on wide windows [android-nav-design] |
 | Back | Button in the top bar, swipe from the left edge | System gesture from both edges, or a system button. None of your own in the content [android-core-quality] |
+| Large title | Shrinks into the bar when people scroll, and is large again at the top [hig-toolbars] | Small, medium or large top bar [android-app-bars]. Samsung: centered in a tall header [samsung-app-bar] |
 | Main action | A button in the top bar, or in the content | Often a floating button. At most one [android-nav-design] |
 | More actions | Menu behind "..." in the top bar | The same, behind three dots |
 | Choices after a tap | Action sheet [hig-action-sheets] | Bottom sheet or menu |
@@ -57,6 +58,7 @@ Neither system lets an app run whenever it likes. Plan so that nothing breaks if
 
 <!-- links: written by tools/check.py --fix -->
 [android-accessibility-design]: https://developer.android.com/design/ui/mobile/guides/foundations/accessibility
+[android-app-bars]: https://developer.android.com/develop/ui/compose/components/app-bars
 [android-background]: https://developer.android.com/develop/background-work/background-tasks
 [android-core-quality]: https://developer.android.com/docs/quality-guidelines/core-app-quality
 [android-floating-toolbar]: https://developer.android.com/develop/ui/compose/components/floating-toolbar
@@ -79,6 +81,8 @@ Neither system lets an app run whenever it likes. Plan so that nothing breaks if
 [hig-privacy]: https://developer.apple.com/design/human-interface-guidelines/privacy
 [hig-ratings]: https://developer.apple.com/design/human-interface-guidelines/ratings-and-reviews
 [hig-tab-bars]: https://developer.apple.com/design/human-interface-guidelines/tab-bars
+[hig-toolbars]: https://developer.apple.com/design/human-interface-guidelines/toolbars
 [hig-typography]: https://developer.apple.com/design/human-interface-guidelines/typography
 [play-deletion]: https://support.google.com/googleplay/android-developer/answer/13327111
 [play-foreground]: https://support.google.com/googleplay/android-developer/answer/13392821
+[samsung-app-bar]: https://developer.samsung.com/one-ui/comp/app-bar.html

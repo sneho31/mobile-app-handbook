@@ -79,6 +79,8 @@ These are the stable ones. Dates are in [deadlines.md](deadlines.md), framework 
 |---|---|
 | Main sections in the bottom bar | 3 to 5 [android-nav-design] |
 | Title in the top bar, iPhone | Under 15 characters [hig-toolbars] |
+| Tall header, open | About 40% of the window, measured on two Samsung screens. No official number |
+| Buttons in Samsung's top bar | At most 3 [samsung-app-bar] |
 | Settings on one screen ([chapter 21](../guide/21-settings-and-detail-pages.md)) | Fewer than 15 [android-settings] |
 | Levels that hide something | At most 2 [nng-progressive-disclosure] |
 | Actions in a notification, Android | Up to 3 [android-notification-design] |
@@ -139,4 +141,5 @@ These are the stable ones. Dates are in [deadlines.md](deadlines.md), framework 
 [play-preview-assets]: https://support.google.com/googleplay/android-developer/answer/9866151
 [play-size]: https://support.google.com/googleplay/android-developer/answer/9859372
 [play-vitals]: https://support.google.com/googleplay/android-developer/answer/9844486
+[samsung-app-bar]: https://developer.samsung.com/one-ui/comp/app-bar.html
 [w3c-wcag]: https://www.w3.org/TR/WCAG22/

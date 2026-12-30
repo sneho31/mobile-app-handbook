@@ -151,6 +151,9 @@ Every claim in the handbook points to a row here by its short name, for example 
 | android-notification-design | [Notification design](https://developer.android.com/design/ui/mobile/guides/home-screen/notifications) | guideline | 2026-12-28 |
 | android-notification-permission | [Notification runtime permission](https://developer.android.com/develop/ui/views/notifications/notification-permission) | rule | 2026-12-28 |
 | android-live-updates | [Live Update notifications](https://developer.android.com/develop/ui/views/notifications/live-update) | guideline | 2026-12-28 |
+| android-app-bars | [App bars in Compose, with the three ways to react to scrolling](https://developer.android.com/develop/ui/compose/components/app-bars) | docs | 2026-12-30 |
+| samsung-app-bar | [One UI: app bar](https://developer.samsung.com/one-ui/comp/app-bar.html) | guideline | 2026-12-30 |
+| samsung-layout | [One UI: basic layout, viewing and interaction area](https://developer.samsung.com/one-ui/layout/basic.html) | guideline | 2026-12-30 |
 | android-settings | [Settings design](https://developer.android.com/design/ui/mobile/guides/patterns/settings) | guideline | 2026-12-29 |
 | android-settings-system | [Settings guidelines of Android's own project](https://source.android.com/docs/core/settings/settings-guidelines) | guideline | 2026-12-29 |
 | android-passkeys-design | [Passkeys design](https://developer.android.com/design/ui/mobile/guides/patterns/passkeys) | guideline | 2026-12-28 |
